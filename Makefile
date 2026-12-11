@@ -181,9 +181,9 @@ vnc :
 
 
 astap_x86:
-	wget  https://netactuate.dl.sourceforge.net/project/astap-program/star_databases/h18_star_database_mag18_astap.deb
-	sudo dpkg -i h18_star_database_mag18_astap.deb
-	rm h18_star_database_mag18_astap.deb
+	wget  https://netactuate.dl.sourceforge.net/project/astap-program/star_databases/d50_star_database.deb
+	sudo dpkg -i d50_star_database.deb
+	rm d50_star_database.deb
 	wget https://phoenixnap.dl.sourceforge.net/project/astap-program/linux_installer/astap_amd64.deb
 	sudo dpkg -i astap_amd64.deb
 	rm astap_amd64.deb
@@ -192,9 +192,9 @@ astap_x86:
 astap:
 	wget https://master.dl.sourceforge.net/project/astap-program/star_databases/d50_star_database.deb
 	sudo dpkg -i d50_star_database.deb
-	wget https://versaweb.dl.sourceforge.net/project/astap-program/linux_installer/astap_arm64.deb
-	sudo dpkg -i astap_arm64.deb
-	rm astap_arm64.deb  d50_star_database.deb
+	wget https://master.dl.sourceforge.net/project/astap-program/linux_installer/astap_aarch64.deb
+	sudo dpkg -i astap_aarch64.deb
+	rm astap_aarch64.deb  d50_star_database.deb
 
 groups :
 	sudo usermod -a -G dialout $(USER)
